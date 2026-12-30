@@ -1,6 +1,6 @@
 cask "menubar-timer" do
-  version "0.1.0"
-  sha256 "cecbb5da1a87ae2d1e3224511ec86e2c66e05a0e30c34f7e83c9ee0c11efe092"
+  version "0.2.0"
+  sha256 "ac43a8f10b59f191015132079eba3a50266d2de5c23b7c8cd4dbcb217578192f"
 
   url "https://github.com/JahnTech/menubar-timer/releases/download/v#{version}/Menubar-Timer-#{version}.dmg"
   name "Menubar Timer"
